@@ -1,13 +1,11 @@
 const std = @import("std");
 const testing = std.testing;
 
-const year2025 = @import("2025/08/08.zig");
+const year2026 = @import("2026/01/solution.zig");
 
-pub fn main() !void {
-    var gpa = std.heap.GeneralPurposeAllocator(.{}){};
-    const allocator = gpa.allocator();
+pub fn main(init: std.process.Init) !void {
 
-    try year2025.execute(allocator);
+    try year2026.execute(init.gpa);
 }
 
 test {
