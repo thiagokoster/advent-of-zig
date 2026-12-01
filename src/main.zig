@@ -5,7 +5,7 @@ const year2026 = @import("2026/01/solution.zig");
 
 pub fn main(init: std.process.Init) !void {
 
-    try year2026.execute(init.gpa);
+    try year2026.execute(init.io, init.gpa);
 }
 
 test {
