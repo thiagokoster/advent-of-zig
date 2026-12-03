@@ -1,7 +1,7 @@
 const std = @import("std");
 const testing = std.testing;
 
-const year2026 = @import("2026/02/solution.zig");
+const year2026 = @import("2026/03/solution.zig");
 
 pub fn main(init: std.process.Init) !void {
 
